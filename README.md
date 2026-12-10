@@ -2,7 +2,8 @@
 
 An analysis of why telecom customers leave and which segments are most at risk, built with PostgreSQL and Power BI.
 
-![Dashboard Preview](dashboard.png)
+<img width="1210" height="668" alt="Screenshot 2026-12-10 121617" src="https://github.com/user-attachments/assets/a17d9cb0-a479-49d9-989e-de200f31f1b8" />
+
 
 ## 📌 Objective
 
@@ -106,12 +107,6 @@ These patterns show associations, not proven causes, so each action should be te
 - Churn views by gender, contract, internet service, tenure and payment method
 - Slicers for internet service, contract and payment method
 
-## 🚀 How to Run
-
-1. Download this repository.
-2. Create a PostgreSQL table named `tele_churn` and import the dataset.
-3. Run the SQL queries in pgAdmin or any PostgreSQL client.
-4. Open the `.pbix` file in Power BI Desktop to explore the dashboard.
 
 ## 👤 Author
 
